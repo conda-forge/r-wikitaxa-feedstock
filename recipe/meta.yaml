@@ -3,7 +3,7 @@
 
 package:
   name: r-wikitaxa
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 2a6e7442fddc0050af80025339da62746149badb8084e98470311ce6e5b64045
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   script: R CMD INSTALL --build .
   rpaths:
